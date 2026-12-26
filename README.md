@@ -1,10 +1,11 @@
+```html
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:101A16,100:2E7D32&height=190&section=header&text=Rocky%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20MERN%20Stack&descSize=17&descAlignY=58"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:101A16,100:2E7D32&height=190&section=header&text=Rocky%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20Engineer%20%7C%20MERN%20Stack&descSize=17&descAlignY=58"
     alt="Rocky Kumar"
   />
 
@@ -28,9 +29,9 @@
   About Me
 </h2>
 
-Hello! I'm **Rocky Kumar**, a Software Developer from Kotdwara, Uttarakhand, India.
+Hello! I'm **Rocky Kumar**, a Software Developer Engineer from Kotdwara, Uttarakhand, India.
 
-- <img src="https://api.iconify.design/mdi/briefcase-outline.svg?color=%2380CBC4" width="19" align="center" /> Currently working as a **Software Developer at DR Design Pvt. Ltd.**
+- <img src="https://api.iconify.design/mdi/briefcase-outline.svg?color=%2380CBC4" width="19" align="center" /> Currently working as a **Software Developer Engineer (MERN Stack) at DR Design Pvt. Ltd.**
 
 - <img src="https://api.iconify.design/mdi/laptop.svg?color=%2380CBC4" width="19" align="center" /> Developing full-stack web applications using the MERN Stack.
 
@@ -174,3 +175,4 @@ Python, AI API Integration, Docker and CI/CD.
   />
 
 </div>
+```
