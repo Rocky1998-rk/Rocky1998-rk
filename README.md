@@ -1,44 +1,55 @@
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
+
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Rocky%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Development%20Engineer%20%7C%20MERN%20Stack&descSize=16&descAlignY=58"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:101A16,100:2E7D32&height=190&section=header&text=Rocky%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20MERN%20Stack&descSize=17&descAlignY=58"
     alt="Rocky Kumar"
   />
-</div>
 
-<h3 align="center">
-  Software Development Engineer | MERN Stack Developer
-</h3>
+  <p>
+    Building modern, responsive and scalable web applications.
+  </p>
 
-<p align="center">
-  Building modern, responsive and scalable web applications.
-</p>
-
-<p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=Rocky1998-rk&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge"
+    src="https://komarev.com/ghpvc/?username=Rocky1998-rk&label=PROFILE%20VIEWS&color=2E7D32&style=for-the-badge"
     alt="Profile Views"
   />
-</p>
+
+</div>
+
+<br/>
 
 <!-- ===================== ABOUT ME ===================== -->
 
-## 👨‍💻 About Me
+<h2>
+  <img src="https://api.iconify.design/mdi/account-circle-outline.svg?color=%2380CBC4" width="25" height="25" align="center" />
+  About Me
+</h2>
 
-Hello! I'm **Rocky Kumar**, a Software Development Engineer from Kotdwara, Uttarakhand, India.
+Hello! I'm **Rocky Kumar**, a Software Developer from Kotdwara, Uttarakhand, India.
 
-- 💼 Currently working as a **Software Development Engineer (MERN Stack)** at DR Design Pvt. Ltd.
-- 💻 Developing full-stack web applications using the MERN stack.
-- ⚙️ Working with React.js, Node.js, Express.js and MongoDB.
-- 🔌 Building REST APIs and integrating backend services.
-- 🌱 Exploring Python, AI integrations and modern development technologies.
-- 🎓 Completed Full Stack Web Development (MERN Stack) training from Brillica Services, Dehradun.
+- <img src="https://api.iconify.design/mdi/briefcase-outline.svg?color=%2380CBC4" width="19" align="center" /> Currently working as a **Software Developer at DR Design Pvt. Ltd.**
+
+- <img src="https://api.iconify.design/mdi/laptop.svg?color=%2380CBC4" width="19" align="center" /> Developing full-stack web applications using the MERN Stack.
+
+- <img src="https://api.iconify.design/mdi/code-braces.svg?color=%2380CBC4" width="19" align="center" /> Working with React.js, Node.js, Express.js and MongoDB.
+
+- <img src="https://api.iconify.design/mdi/api.svg?color=%2380CBC4" width="19" align="center" /> Building REST APIs and integrating backend services.
+
+- <img src="https://api.iconify.design/mdi/sprout-outline.svg?color=%2380CBC4" width="19" align="center" /> Exploring Python, AI integrations and modern development technologies.
+
+- <img src="https://api.iconify.design/mdi/school-outline.svg?color=%2380CBC4" width="19" align="center" /> Completed Full Stack Web Development (MERN Stack) training from Brillica Services, Dehradun.
+
+<br/>
 
 <!-- ===================== TECH STACK ===================== -->
 
-## 🛠️ Technologies & Tools
+<h2>
+  <img src="https://api.iconify.design/mdi/code-tags.svg?color=%2380CBC4" width="25" align="center" />
+  Technologies & Tools
+</h2>
 
 ### Frontend Development
 
@@ -68,35 +79,58 @@ Hello! I'm **Rocky Kumar**, a Software Development Engineer from Kotdwara, Uttar
 
 Python, AI API Integration, Docker and CI/CD.
 
-<!-- ===================== GITHUB STATS ===================== -->
+<br/>
 
-## 📊 GitHub Statistics
+<!-- ===================== GITHUB STATISTICS ===================== -->
+
+<h2>
+  <img src="https://api.iconify.design/mdi/chart-box-outline.svg?color=%2380CBC4" width="25" align="center" />
+  GitHub Statistics
+</h2>
 
 <p align="center">
+
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Rocky1998-rk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=Rocky1998-rk&show_icons=true&hide_border=true&bg_color=101A16&title_color=80CBC4&text_color=DCE7E2&icon_color=66BB6A&rank_icon=github"
     alt="Rocky's GitHub Stats"
   />
 
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rocky1998-rk&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rocky1998-rk&layout=compact&hide_border=true&bg_color=101A16&title_color=80CBC4&text_color=DCE7E2"
     alt="Top Languages"
   />
+
 </p>
+
+<br/>
+
+<!-- ===================== CONTRIBUTION STREAK ===================== -->
+
+<h2>
+  <img src="https://api.iconify.design/mdi/chart-timeline-variant.svg?color=%2380CBC4" width="25" align="center" />
+  Contribution Streak
+</h2>
 
 <p align="center">
+
   <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=Rocky1998-rk&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
+    width="85%"
+    src="https://streak-stats.demolab.com?user=Rocky1998-rk&background=101A16&ring=66BB6A&fire=80CBC4&currStreakLabel=80CBC4&sideLabels=A7B8AE&dates=8FA99A&sideNums=DCE7E2&currStreakNum=FFFFFF&border=2D4539&hide_border=true"
+    alt="GitHub Contribution Streak"
   />
+
 </p>
 
-<!-- ===================== CONNECT ===================== -->
+<br/>
 
-## 🤝 Connect With Me
+<!-- ===================== CONNECT WITH ME ===================== -->
+
+<h2>
+  <img src="https://api.iconify.design/mdi/account-multiple-outline.svg?color=%2380CBC4" width="25" align="center" />
+  Connect With Me
+</h2>
 
 <p align="center">
 
@@ -123,17 +157,19 @@ Python, AI API Integration, Docker and CI/CD.
 
 </p>
 
+<br/>
+
 <!-- ===================== FOOTER ===================== -->
 
 <div align="center">
 
-  ### 💻 Keep Learning. Keep Building. Keep Growing.
+  <h3>Keep Learning. Keep Building. Keep Growing.</h3>
 
-  **Thanks for visiting my GitHub profile!** ⭐
+  <p>Thanks for visiting my GitHub profile!</p>
 
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2E7D32,100:101A16&height=100&section=footer"
     alt="Footer"
   />
 
